@@ -7,26 +7,151 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="facture"
-<header class="en tete"
-    <<div >
-        <h2>TechSolution SAS</h2>
-        <p>123 Avenue de l'innovation</p>
-        <p>75001 Paris,France</p>
-        <p>Email:contact@techsolution.fr</p>
-        <p>Tél:+33 1 23 45 67 89</p>
-        <p>SIRET: 123 456 789 00012 </p> 
-    </div>
+<table class="entete">
+    <tr>
+        <td>
+            <h2>TechSolutions SAS</h2>
+            <p>123 Avenue de l'Innovation</p>
+            <p>75001 Paris, France</p>
+            <p>Email : contact@techsolution.fr</p>
+            <p>Tél : +33 1 23 45 67 89</p>
+        </td>
 
-    <div class="info-facture"
-    <h2>FACTURER A</h2>
-    <p>Digital Innovation SARL </p>
-    <P>56 Rue du Commerce </P>
-    <p>Siret: 987 654 321 00021</p>
+        <td class="facture">
+            <h2>FACTURE</h2>
+            <table>
+                <tr>
+                    <td>Facture N°</td>
+                    <td>FA-2023-0458</td>
+                </tr>
+                <tr>
+                    <td>Date</td>
+                    <td>10/04/2025</td>
+                </tr>
+                <tr>
+                    <td>Échéance</td>
+                    <td>10/05/2025</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
 
-
+<table class ="entete2">
+    <tr>
+        <th>À FACTURER :</th>
+    </tr>
+</table>
 
     
+<table class="client">
+    <tr>
+        <td>
+            <strong>Digital Innovations SARL</strong>
+            <p>56 Rue du Commerce</p>
+            <p>69002 Lyon, France</p>
+            <p>SIRET : 987 654 321 00021</p>
+        </td>
+    </tr>
+</table>
+
+<table class="prestations">
+    <tr>
+        <th>Description</th>
+        <th>Quantité</th>
+        <th>Prix unitaire</th>
+        <th>Total HT</th>
+    </tr>
+
+    <tr>
+        <td>Developpement Site Web E-commerce Design et developpement front-end responsive
+
+        <td>1</td>
+        <td>6500 €</td>
+        <td>6500 €</td>
+    </tr>
+
+    <tr>
+        <td>API Paiement Integration des solutions de paiement
+        <td>1</td>
+        <td>1200 €</td>
+        <td>1200 €</td>
+    </tr>
+
+    <tr>
+        <td>Hebergement Premium Scaleway Cloud - 12 mois
+        <td>1</td>
+        <td>1200 €</td>
+        <td>1200 €</td>
+    </tr>
+
+    <tr>
+        <td>Formation Utilisateur Sessions de 4 heures (tarif horaire)
+        <td>1</td>
+        <td>1200 €</td>
+        <td>1200 €</td>
+    </tr>
+
+    
+
+    <tr>
+        <td>Sous-total HT
+        <td></td>
+        <td></td>
+        <td>10460,00 €</td>
+    </tr>
+
+     <tr>
+        <td>TVA (20%)
+        <td></td>
+        <td></td>
+        <td>2092,00 €</td>
+    </tr>
+
+    <tr>
+        <td>Total TTC
+        <td></td>
+        <td></td>
+        <td>12522,00 €</td>
+    </tr>
+
+
+</table>
+
+<table class="paiements">
+    <h2>Information de paiement</h2>
+    <tr>
+        <td><strong>IBAN</strong></td>
+        <td>FR76 1234 5678 9012 3456 7890 123</td>
+                
+    </tr>
+
+     <tr>
+        <td><strong>BIC</strong></td>
+        <td>AGRIFPPR </td>
+                
+    </tr>
+    <tr>
+        <td><strong>banque</strong> crédit agricole, Paris
+                   
+    </tr>
+</table>
+    
+<table class="conditions">
+ <tr> 
+        <td>
+            <h2>Conditions de paiement</h2>
+            <p>Paiement dû a 30 jours date de facture. Un interet de 10% sera applique sur les paiements effectues apres la date d'echeance.</p>
+            <p>Nous vous remercions pour votre confiance !</p>
+        
+        </td>
+    </tr>
+   
+</table>
+
+
 </header>
+</main>
+
 </body>
 </html>

@@ -1,0 +1,91 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10PX;
+    min-height: 100vh;
+    overflow: auto;
+
+}
+
+
+
+.entete {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.entete h2{
+    color: #47769c; 
+}
+
+.entete td {
+    width: 50%;
+    vertical-align: top;
+}
+
+.facture {
+    text-align: right;
+}
+
+.facture h2:first-child {
+    color: #d66b72;
+}
+
+.facture table {
+    margin-left: auto;
+    border-collapse: collapse;
+}
+
+.facture table td {
+    padding: 5px;
+}
+
+.client {
+    width: 100%;
+    background-color: #edf3fc;
+    border-left: 4px solid #47769c;
+    border-radius: 8px;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px
+}
+
+.client td {
+    padding: 15px;
+    color: #333;
+}
+
+.client p {
+    margin: 4px 0;
+    font-size: 13px;
+}
+
+.prestations {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.prestations th,
+.prestations td {
+    padding: 10px;
+    text-align: left;
+}
+
+.entete2 {
+    margin-top: 20px;
+    COLOR: #767d89
+}
+
+.paiements td {
+    
+    color: #333;
+    
+}
+
+.conditions h2 {
+    color: #333;
+}
+
+
+h2{
+    color: #333;
+}
