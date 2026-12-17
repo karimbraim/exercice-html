@@ -1,0 +1,18 @@
+button{
+    padding: 10px;
+    cursor: pointer;
+
+
+}
+
+.card {
+background-color: rgb(158, 39, 39);
+padding: 20px;
+border-radius: 20px;
+width: 300px;
+}
+
+.card--dark{
+    background-color: blue;
+    color: orange;
+}
